@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+form {
+    display: flex;
+    gap: 20px;
+        margin-top: 10%;
+        margin-left: 32%;
+
+}
+
+.recuperarSenha{
+    width: 500px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+      margin: 100px auto;
+  padding: 40px;
+
+
+}
+form Label {
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+}
+.recuperarSenha Input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 20px;
+    border: 1px solid #aaa;
+    background: #3a3a4f;
+    color: rgb(0, 0, 0);
+    background: white;
+}
+.recuperarSenha Input::placeholder {
+    color: #ccc;
+}
+.recuperarSenha button {
+    width: 100%;
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+    background: #3a3a4f;
+    color: rgb(0, 0, 0);
+    background: #3227c8;
+    font-size: 16px;
+    cursor: pointer;
+}
+.recuperarSenha button:hover {
+    background: #3227c8;
+    opacity: 0.9;
+}
+
+.btn-voltar button {
+        width: 100%;
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+    background: #3a3a4f;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    cursor: pointer;
+    background-color: white;
+    border: 1px solid #ccc;
+}
+.btn-voltar button:hover {
+      background: #eaeaea;
+    opacity: 0.9;
+}
